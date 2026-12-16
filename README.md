@@ -6,6 +6,6 @@ files for LizardByte's infrastructure repositories. The
 
 ## License
 
-Original repository content is available under the
-[GNU Affero General Public License version 3](LICENSE). Files with separate
-notices are governed by their applicable terms.
+LizardByte LLC's original material is available under the
+[LizardByte Source-Available License 1.0](LICENSE). Separate license and
+attribution notices govern the files and assets they identify.
